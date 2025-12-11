@@ -1,0 +1,51 @@
+import { useId } from "react"
+
+
+
+
+function App(){
+  
+return (
+  <div>
+  <UserForm/>
+  <hr/>
+  <UserForm/>
+  </div>
+
+)
+    
+}
+
+
+function UserForm(){
+  const name=useId();
+  const password =useId();
+  const terms =useId();
+  const skills =useId();
+
+return (
+  <div>
+  <form action="">
+    <label htmlFor={name}>Enter User Name</label>
+    <input id={name} type="text" placeholder="enter name"/>
+    <br/><br/>
+     <label htmlFor={password}>Enter User Password</label>
+    <input id={password} type="text" placeholder="enter password"/>
+    <br/><br/>
+     <label htmlFor={skills}>Enter User Skills</label>
+    <input id={skills} type="text" placeholder="enter skills"/>
+    <br/><br/>
+
+    
+    <input id={skills} type="checkbox" placeholder="enter skills"/>
+     <label htmlFor={skills}>Term and Condition</label>
+  </form>
+  </div>
+
+)
+   
+}
+
+
+
+export default App
